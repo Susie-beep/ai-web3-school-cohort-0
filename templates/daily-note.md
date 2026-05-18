@@ -44,7 +44,7 @@
 【日期】YYYY-MM-DD
 【今日完成】
 【明日计划】
-【仓库链接】https://github.com/<你的用户名>/ai-web3-school-cohort-0
+【仓库链接】https://github.com/Susie-beep/ai-web3-school-cohort-0
 【Handbook 章节】
 ```
 
